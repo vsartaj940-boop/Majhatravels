@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Majha Travels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+    body { background:#f5f7fa; }
+    header { background:#0a66c2; color:white; padding:15px 50px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; }
+    header img { height:50px; }
+    nav a { color:white; margin:0 15px; text-decoration:none; }
+    .hero { background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat; height:90vh; display:flex; flex-direction:column; justify-content:center; align-items:center; color:white; text-align:center; }
+    .hero h2 { font-size:40px; margin-bottom:10px; }
+    .hero button { padding:10px 20px; border:none; background:#ff7a18; color:white; border-radius:5px; cursor:pointer; }
+    .section { padding:50px; text-align:center; }
+    .cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+    .card { background:white; padding:20px; width:250px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+    .card img { width:100%; border-radius:10px; }
+    .card button { margin-top:10px; padding:8px 15px; background:#0a66c2; color:white; border:none; border-radius:5px; }
+    footer { background:#222; color:white; padding:20px; text-align:center; }
+    .whatsapp {
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      padding:15px;
+      border-radius:50%;
+      font-size:20px;
+      text-decoration:none;
+    }
+    .contact-info { margin-top:20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="/mnt/data/Majha Travels brand logo.png" alt="Majha Travels Logo">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#packages">Packages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Explore the World with Majha Travels</h2>
+  <p>Fly With Us</p>
+  <button>Book Now</button>
+</section>
+
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card"><h3>Tour Packages</h3><p>Best holiday deals worldwide.</p></div>
+    <div class="card"><h3>Visa Services</h3><p>Fast and reliable visa processing.</p></div>
+    <div class="card"><h3>Air Tickets</h3><p>Affordable flight bookings.</p></div>
+    <div class="card"><h3>B2B Deals</h3><p>Exclusive deals for partners.</p></div>
+  </div>
+</section>
+
+<section id="packages" class="section">
+  <h2>Popular Packages</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
+      <h3>Dubai</h3>
+      <p>5 Days - $499</p>
+      <button>Book Now</button>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+      <h3>Paris</h3>
+      <p>6 Days - $799</p>
+      <button>Book Now</button>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1">
+      <h3>Australia</h3>
+      <p>7 Days - $999</p>
+      <button>Book Now</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Name" required><br><br>
+    <input type="email" placeholder="Email" required><br><br>
+    <textarea placeholder="Message" required></textarea><br><br>
+    <button type="submit">Send</button>
+  </form>
+
+  <div class="contact-info">
+    <p><strong>📞 WhatsApp:</strong> +61468248354</p>
+    <p><strong>📧 Email:</strong> majhatravels484@gmail.com</p>
+    <p><strong>📍 Address:</strong> 24/1 Blacktown NSW, Sydney</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Majha Travels | All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/61468248354?text=Hello%20Majha%20Travels,%20I%20want%20to%20book%20a%20travel%20service" target="_blank">💬</a>
+
+</body>
+</html>
